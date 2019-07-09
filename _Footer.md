@@ -41,6 +41,6 @@
 * **Email: skumaronline15@gmail.com** 
 * **Phone: +91 9570268540**
 * **[Linkdin](https://www.linkedin.com/in/sumitnce1)**
-* **[Facbook](https://www.facebook.com/sumitnce1)**
+* **[Facebook](https://www.facebook.com/sumitnce1)**
 
 ## Thank You!
